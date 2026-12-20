@@ -1,5 +1,5 @@
 // Léo Finance OS — Sync Data (auto-généré, ne pas modifier)
-// Dernière sync: 2026-12-19T04:28:02.126Z
+// Dernière sync: 2026-12-20T04:11:25.762Z
 // Semaines synchronisées: 140
 window.__SYNC_DATA__ = {
   "weeks": {
@@ -1378,9 +1378,10 @@ window.__SYNC_DATA__ = {
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
   ],
-  "last_sync": "2026-12-19T04:28:02.126Z",
+  "last_sync": "2026-12-20T04:11:25.762Z",
   "synced_fields": [
     "ca",
     "retours",
