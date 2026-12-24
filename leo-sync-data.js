@@ -1,5 +1,5 @@
 // Léo Finance OS — Sync Data (auto-généré, ne pas modifier)
-// Dernière sync: 2026-12-23T05:19:20.675Z
+// Dernière sync: 2026-12-24T05:24:51.091Z
 // Semaines synchronisées: 143
 window.__SYNC_DATA__ = {
   "weeks": {
@@ -583,13 +583,13 @@ window.__SYNC_DATA__ = {
         "ajouts_panier": 12
       },
       "2026-W52": {
-        "ca": 132.81,
+        "ca": 187.71,
         "retours": 0,
         "ca_email": 0,
-        "commandes": 2,
-        "nouveaux_clients": 2,
+        "commandes": 3,
+        "nouveaux_clients": 3,
         "clients_recurrents": 0,
-        "ajouts_panier": 4
+        "ajouts_panier": 7
       }
     },
     "aitavia": {
@@ -1397,9 +1397,10 @@ window.__SYNC_DATA__ = {
     "2026-12-19",
     "2026-12-20",
     "2026-12-21",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-23"
   ],
-  "last_sync": "2026-12-23T05:19:20.675Z",
+  "last_sync": "2026-12-24T05:24:51.091Z",
   "synced_fields": [
     "ca",
     "retours",
